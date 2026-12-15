@@ -1,0 +1,22 @@
+name: Requirement change
+description: Change to a requirement, design or decision
+labels: ["requirement-change"]
+body:
+  - type: textarea
+    id: ids
+    attributes:
+      label: Affected IDs and documents
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change and reason
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact on design, tests and schedule
+    validations:
+      required: true

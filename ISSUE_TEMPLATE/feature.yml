@@ -1,0 +1,16 @@
+name: Feature
+description: New work that traces to an approved requirement
+labels: ["feature"]
+body:
+  - type: textarea
+    id: req
+    attributes:
+      label: Requirement and design IDs
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and acceptance tests
+    validations:
+      required: true

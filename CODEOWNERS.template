@@ -1,0 +1,3 @@
+# Template. Each repository's CODEOWNERS lists its Tier A paths with the owner.
+# Replace OWNER with the owner's GitHub login.
+* @OWNER
